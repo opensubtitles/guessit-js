@@ -4,6 +4,8 @@ All notable changes to guessit-js are documented here.
 
 ## [Unreleased]
 
+## [5.5.1]
+
 **Fixes found by checking fresh tracker release names (osmeta) against Python.**
 Measured on 73,814 current tracker names and the 414,588 real names: 43 and 213
 results change; every tracker-name change now agrees with Python 4.5.4.
