@@ -77,7 +77,7 @@
     "@types/node": "^26.6.6",
     "@typescript/typescript6": "^6.0.2",
     "@vitest/coverage-v8": "^5.1.1",
-    "binaryen": "^132.0.0",
+    "binaryen": "^134.0.0",
     "esbuild": "^0.28.2",
     "js-yaml": "^5.5.0",
     "rebulk-js": "^3.5.0",
